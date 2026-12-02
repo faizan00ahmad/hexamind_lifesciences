@@ -20,7 +20,7 @@ export default function Contact() {
           <div className="ct-grid">
             <div>
               <div className="ic reveal vis"><div className="ic-ico">⊕</div><div><div className="ic-lbl">Address</div><div className="ic-val">Head Office</div><div className="ic-sub">Plot No. 88/89, Vehari Industrial Estates, Vehari, Punjab, Pakistan</div></div></div>
-              <div className="ic reveal vis"><div className="ic-ico">℡</div><div><div className="ic-lbl">Phone</div><div className="ic-val">+92 61 6775815</div><div className="ic-sub">Mobile: +92 314 6151 383<br />Muhammad Tariq Sharif (CEO)</div></div></div>
+              <div className="ic reveal vis"><div className="ic-ico">℡</div><div><div className="ic-lbl">Phone</div><div className="ic-val">+92 61 6775815</div><div className="ic-sub">Mobile: +92 314 6151 383<br />Muhammad Tariq Sharif (Chairman)</div></div></div>
               <div className="ic reveal vis"><div className="ic-ico">@</div><div><div className="ic-lbl">Email</div><div className="ic-val">info@hexamindlifesciences.com</div><div className="ic-sub">Response within 24 business hours</div></div></div>
               <div className="map reveal vis">
                 <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d6904.735255293913!2d72.282837!3d30.083656!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x393cbf1e7dc20153%3A0x93db1aabc5eda061!2sHexamind%20Life%20Sciences!5e0!3m2!1sen!2sus!4v1770579899288!5m2!1sen!2sus" allowFullScreen loading="lazy" />
